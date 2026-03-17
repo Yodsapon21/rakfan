@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สุขสันต์วันครบรอบ 3 M</title> 
+
+    <style>
+        /* =========================================
+           ส่วนของ CSS (ตกแต่งความสวยงาม)
+           ========================================= */
+        
+        /* นำเข้าฟอนต์น่ารักๆ จาก Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;600&display=swap');
+
+        /* ตั้งค่าพื้นฐานของหน้าเว็บ */
+        body {
+            font-family: 'Mali', cursive; /* ใช้ฟอนต์ที่นำเข้ามา */
+            background-color: #fff0f5; /* สีพื้นหลังชมพูอ่อน (Lavender Blush) */
+            margin: 0;
+            padding: 0;
+            color: #4a4a4a;
+        }
+
+        /* ส่วนหัวของเว็บ (Hero Section) */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 40px 20px;
+            background: linear-gradient(to bottom, #ffd1dc, #fff0f5); /* ไล่สีให้ดูมีมิติ */
+        }
+
+        .hero h1 {
+            color: #ff4757; /* สีตัวอักษรสีแดงอมชมพู */
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1); /* เงาตัวอักษรบางๆ */
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            color: #ff6b81;
+        }
+
+        /* กล่องเนื้อหาหลัก */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .container2 {
+            max-width: 900px;
+           
+        }
+
+        .container2 img{
+            max-width: 200px;
+            height: 200px;
+             margin-left: 78%;
+        }
+        .container2 p{
+            max-width: 200px;
+             margin-left: 78%;
+        }
+
+
+        /* อนิเมชั่นหัวใจเต้น */
+        .heart-beat {
+            color: #ff4757;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite; /* เรียกใช้อนิเมชั่นให้เต้นตลอดเวลา */
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        /* แกลลอรี่รูปภาพ */
+        .gallery {
+            display: grid;
+            /* จัดเรียงรูปภาพอัตโนมัติ ย่อขยายตามหน้าจอ */
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover; /* ทำให้ภาพไม่เบี้ยว */
+            border-radius: 20px; /* มุมโค้งมน */
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1); /* ใส่เงาให้รูปภาพดูเด้งขึ้นมา */
+            transition: transform 0.3s ease; /* เอฟเฟกต์เวลาเอาเมาส์ชี้ */
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05); /* ขยายรูปภาพเล็กน้อยเวลาเอาเมาส์ชี้ */
+        }
+
+        /* กล่องข้อความบอกรัก */
+        .message-box {
+            background-color: white;
+            padding: 50px 40px;
+            border-radius: 30px;
+            text-align: center;
+            margin-top: 50px;
+            box-shadow: 0 10px 25px rgba(255, 107, 129, 0.15); /* เงาสีชมพูอ่อนๆ */
+        }
+
+        .message-box h2 {
+            color: #ff4757;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .message-box p {
+            line-height: 1.8;
+            font-size: 1.2em;
+        }
+
+        /* ส่วนท้าย (Footer) */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            color: #a4b0be;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Happy Anniversary 3 month <span class="heart-beat">❤️</span></h1>
+        <p>สุขสันต์วันครบรอบ 3 เดือน</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="gallery">
+            <img src="Namfon/fan3.jpg" alt="Our Memory 1">
+            <img src="Namfon/fan2.jpg" alt="Our Memory 2">
+            <img src="Namfon/fan4.jpg" alt="Our Memory 3">
+        </section>
+
+        <section class="message-box">
+            <h2>ถึงไออ้วนสุดที่รักของเค้า</h2>
+            <p>
+                ขอบคุณที่เข้ามาเป็นความสุขในทุกๆวันของเค้านะะะ <br>
+                อาจจะไม่ได้มีของขวัญชิ้นใหญ่ราคาแพงให้ <br>
+                แต่เค้าตั้งใจเขียนเว็บนี้ขึ้นมาให้อ้วนเลยนะะะะะ <br>
+                <br>
+                เค้ารักอ้วนที่สุดเลยนะ <br>
+                เค้ารักอ้วนมากๆ นะะะะะ จุ้บๆๆๆๆ 💖
+            </p>
+        </section>
+
+    </div>
+    
+    <div class="container2">
+            <img src="Namfon/nam1.jpg" >
+            <p>จัดทำโดย หมูอ้วน</p>
+    </div>
+    <footer>
+        รักแฟนนน
+    </footer>
+
+</body>
+</html>
